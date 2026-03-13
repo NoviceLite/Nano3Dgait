@@ -1,5 +1,5 @@
 # Nano3Dgait
-The dataset composed of 1,455 gait sequences collected from 120 participants, in the format of 24 SMPL 3D keypoints. The samples collected are naturally diverse in many external factors, including lighting, viewing angle, clothing, race, video resolution, background, and others. 
+The dataset composed of 1,455 gait sequences collected from 120 participants, in the format of 24 SMPL 3D keypoints. The samples are mostly collected in outdoor, less controlled environment with natural diversity in many external factors, including lighting, viewing angle, clothing, race, video resolution, background, and others. 
 
 ## Dataset Split
 The dataset has a preset train set, validation set and test set split with the ratio of 16:4:5 with mixed subject IDs.
